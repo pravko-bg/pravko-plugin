@@ -11,6 +11,8 @@
   "homepage": "https://www.pravko.bg/integrations",
   "repository": "https://github.com/pravko-bg/pravko-plugin",
   "privacyPolicyUrl": "https://www.pravko.bg/privacy#api",
+  "termsOfServiceUrl": "https://www.pravko.bg/terms",
+  "documentationUrl": "https://www.pravko.bg/integrations",
   "supportUrl": "https://www.pravko.bg/integrations",
   "license": "MIT",
   "keywords": [
