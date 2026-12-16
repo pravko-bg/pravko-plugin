@@ -1,0 +1,28 @@
+{
+  "name": "pravko",
+  "displayName": "Pravko",
+  "version": "1.0.0",
+  "description": "Bulgarian and EU law from primary sources: acts and articles in force, Bulgarian and EU court decisions, administrative practice, official forms, company profiles, Parliament bills, citation verification, legal facts, and compliance calendar from pravko.bg. Not legal advice.",
+  "author": {
+    "name": "Pravko",
+    "email": "admin@pravko.bg",
+    "url": "https://www.pravko.bg"
+  },
+  "homepage": "https://www.pravko.bg/integrations",
+  "repository": "https://github.com/pravko-bg/pravko-plugin",
+  "privacyPolicyUrl": "https://www.pravko.bg/privacy#api",
+  "supportUrl": "https://www.pravko.bg/integrations",
+  "license": "MIT",
+  "keywords": [
+    "bulgaria",
+    "bulgarian-law",
+    "law",
+    "legal-research",
+    "case-law",
+    "eu-law",
+    "compliance",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "skills": "./skills"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pravko": {
+      "type": "http",
+      "url": "https://www.pravko.bg/api/mcp"
+    }
+  }
+}
