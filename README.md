@@ -33,7 +33,7 @@ A structured research method for Bulgarian and EU legal questions: name the righ
 
 ```bash
 claude mcp add --transport http pravko https://www.pravko.bg/api/mcp \
-  --header "Authorization: Bearer $PRAVKO_API_KEY"
+  --header "Authorization: Bearer YOUR_PRAVKO_API_KEY"
 ```
 
 When you install the plugin and run your first tool call, Claude opens Pravko's OAuth sign-in flow. Free accounts include 200 requests per month; Pro and Max subscriptions include the API and court practice search, with optional prepaid credits beyond the monthly allowance.
